@@ -7,7 +7,7 @@
 <p align="center">A fast, clean Minecraft: Java Edition launcher for Windows.</p>
 
 <p align="center">
-  <img src="screenshot.png" width="800" alt="Allmine screenshot">
+  <img src="screenshot.png.png" width="800" alt="Allmine screenshot">
 </p>
 
 ## Features
