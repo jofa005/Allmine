@@ -30,12 +30,12 @@
 
 ## Price
 
-**£4.99 in the UK, $5.99 everywhere else**, paid once. One license key works on one PC, with free updates for version 1. Buy it at **[allmine.dev](https://allmine.dev)**.
+**Free to download and look around.** You only need a key to play: **£4.99 in the UK, €5.99 in euro countries, $5.99 everywhere else**, paid once, with a full refund within 14 days if you're not happy. One license key works on one PC, with free updates for version 1. Buy it at **[allmine.dev](https://allmine.dev)**.
 
 ## Getting started
 
 1. **[Download Allmine.exe](https://github.com/jofa005/Allmine/releases/latest/download/Allmine.exe)**. It's one file with nothing to install. Windows may say "Windows protected your PC" because Allmine is new: click **More info**, then **Run anyway**.
-2. Enter the license key you were shown after paying. Lost it? Get it again from [your Polar purchases](https://polar.sh/allmine/portal).
+2. Make instances and add mods for free. When you press **Play**, enter the license key you were shown after paying. Lost it? Get it again from [your Polar purchases](https://polar.sh/allmine/portal).
 3. Sign in with the Microsoft account that owns Minecraft: Java Edition, and press **Play**.
 
 Needs Windows 10 or 11 and an internet connection.
